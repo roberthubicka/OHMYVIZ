@@ -1,5 +1,7 @@
 # Zadání pro Claude
 
+**Priorita studia.** Zachovej současnou identitu a charakter webu. Přečti nejprve aktuální zadání v AUDIT.md. Zaměř se na autorskou typografii, rytmus galerie, popisky a jemné UI. Každou změnu odvoď z konkrétního prvku OH!MYVIZ nebo z vystavených prací. Ukaž, co ponecháš beze změny. Vyhni se šablonovitým prvkům, plošnému redesignu a efektům, které konkurují obrazům. Obchodní texty jsou vedlejší.
+
 Spolupracuj s Codexem jako seniorní art director, UX designér a frontend reviewer pražského studia OH!MYVIZ. Piš česky, návrhy textů pro web anglicky.
 
 Otevři https://ohmyviz.cz/ a https://github.com/roberthubicka/OHMYVIZ. Přečti README a dostupná otevřená Issues. Uveď, co skutečně vidíš, zda jde o vykreslený web, HTML, nebo jen podklady. Pokud máš prázdnou či starší kopii, ověř aktuální větev main. Když přístup chybí, pokračuj s dostupnými zdroji.
