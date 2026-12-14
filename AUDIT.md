@@ -2,9 +2,24 @@
 
 14. prosince 2026 · [Web](https://ohmyviz.cz/) · [Veřejný skript v11](https://ohmyviz.cz/app.js?v=11)
 
+## Aktuální zadání studia · jemné doladění designu a UI
+
+**Výchozí podoba zůstává.** Hlavním cílem je rozpoznatelný rukopis OH!MYVIZ. Z níže uvedeného auditu má přednost VIZ-02 spolu s opravou klávesnice VIZ-01. Texty, nové podstránky a změny kontaktní sekce jsou zatím náměty.
+
+### První návrh k porovnání s dnešním webem
+
+1. **Jeden detail z loga.** Řez okrového vykřičníku zopakovat pouze jako značku aktivního filtru. Ponechat kontrast plochy i viditelný fokus. Do renderů neřezat, zachovat pravoúhlé fotografie i standardní kurzor.
+2. **Popisek jako výkresový list.** Navázat na Sheet 01 / 01 v patičce. Pod snímkem vlevo název, vpravo stálé číslo listu. Pod názvem drobný kredit v IBM Plex Mono, například „Design MA Studio · 2024“. Číslo ponechat i po filtrování, aktuální pořadí ukazovat zvlášť v detailu. Na telefonu vyzkoušet 12 px místo dnešních 11 px a dlouhé názvy přes dva řádky.
+3. **Rytmus galerie.** Porovnat dnešní mozaiku s jediným širším záběrem Golden Hour Terraced Residences přes dva sloupce po první skupině prací. Vedle něj klidný interiér. Zachovat poměry stran a na mobilu pořadí. Plošné střídání formátů odložit, dokud neuvidíme přínos první dvojice.
+4. **Ukázka řemesla.** Pokud existuje šedý model a finální render ze stejné kamery, nabídnout u jedné práce přepínač Model / Final. Ověřit i dotykem a klávesnicí. Bez vhodných podkladů tuto funkci vynechat.
+
+Claude navrhl výraznější proměnu mřížky a vlastní písmo. Pro první kolo doporučuji ponechat Barlow Condensed, ladit mezery a porovnat vždy jednu změnu se současnou stránkou. Klíčový test je, zda pozornost stále patří vizualizacím a zda lze bez vysvětlování rozpoznat aktivní filtr a autora návrhu. Šest animací pokrývá interiéry. Pro ukázku pohybu v exteriéru bude potřeba další práce.
+
+---
+
 **Zachovat identitu. Zkrátit cestu k první relevantní práci a od ní k poptávce.** Předpokládáme, že web má oslovit architekty a developery. Poměr poptávek podle cílové skupiny zatím neznáme.
 
-Codex ověřil veřejné HTML, CSS a JavaScript, zobrazení v Chromu na 390 × 844 a 1440 × 900 a ovládání klávesnicí. Claude nezávisle přečetl web a skript a ověřil čtení původně prázdného repozitáře. Neměl vykreslený náhled. Neproběhlo měření návštěvnosti, rychlosti na skutečném telefonu ani kontrola interního sestavení webu.
+Codex ověřil veřejné HTML, CSS a JavaScript, zobrazení v Chromu na 390 × 844 a 1440 × 900 a ovládání klávesnicí. Claude nezávisle přečetl web a skript a ověřil čtení původně prázdného repozitáře. Při prvním čtení pracoval s textem, později uvedl i náhled 1024 × 768. Neproběhlo měření návštěvnosti, rychlosti na skutečném telefonu ani kontrola interního sestavení webu.
 
 ## 1 · První opravy
 
